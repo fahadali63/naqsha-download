@@ -1,7 +1,7 @@
 <p align="center"><img src="images/banner.png" alt="Naqsha: plan the scheme, pass LDA, know the profit. The optimizer is open on a sample housing scheme."></p>
 
 <p align="center">
-  <a href="https://github.com/fahadali63/naqsha-download/releases/latest"><img src="images/button-download.png" height="62" alt="Download for Windows"></a>
+  <a href="https://github.com/fahadali63/naqsha-download/releases/latest/download/Naqsha-Setup.zip"><img src="images/button-download.png" height="62" alt="Download for Windows"></a>
   &nbsp;
   <a href="https://fpronaqsha.vercel.app/app"><img src="images/button-web.png" height="62" alt="Open in the browser"></a>
 </p>
@@ -39,8 +39,8 @@ Naqsha draws housing scheme master plans for Lahore. Bring a boundary and it lay
 
 ## Install
 
-1. Open the [latest release](https://github.com/fahadali63/naqsha-download/releases/latest) and download **Naqsha-Setup.exe**.
-2. Run it. The app is not signed with a paid certificate yet, so Windows shows a blue box. Choose **More info**, then **Run anyway**.
+1. Open the [latest release](https://github.com/fahadali63/naqsha-download/releases/latest) and download **Naqsha-Setup.zip**. The two "Source code" files there are only this page.
+2. Open the zip and run **Naqsha-Setup.exe**. The app is not signed with a paid certificate yet, so Windows shows a blue box. Choose **More info**, then **Run anyway**.
 3. Start with a boundary (KML, KMZ, GeoJSON, Shapefile, DWG, DXF, PDF or a picture), or open the sample scheme.
 
 **You need:** Windows 10 or 11 (64-bit), 8 GB of memory and 1 GB of free disk space. The internet is only used for satellite pictures and the optional AI.
